@@ -1,0 +1,13 @@
+{
+  "id": "a4172961-8e22-4c6e-9985-bf18fffc0814",
+  "name": "T-QT C6 Blink",
+  "description": "Blink the onboard breathing LED on GPIO9 every half second.",
+  "boards": [
+    "lilygo/t-qt-c6"
+  ],
+  "upstream": "https://github.com/espressif/esp-idf/blob/f5c3654a1c2d2a01f7f67def7a0dc48e691f63c0/examples/get-started/blink/main/blink_example_main.c",
+  "tags": [
+    "example"
+  ],
+  "author_id": "espressif"
+}
