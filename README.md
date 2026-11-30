@@ -11,6 +11,7 @@ EspHub projects and firmware examples for LILYGO T-QT series.
 | Slug | Name | Boards |
 | --- | --- | --- |
 | `blink` | T-QT C6 Blink | `lilygo/t-qt-c6` |
+| [lvgl-music-demo](projects/lvgl-music-demo) | T-QT C6 LVGL Music Demo | `lilygo/t-qt-c6` |
 
 ## Return to EspHub Bootloader
 
