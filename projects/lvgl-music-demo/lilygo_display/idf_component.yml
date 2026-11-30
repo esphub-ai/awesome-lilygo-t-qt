@@ -1,0 +1,4 @@
+# Upstream setup.py adds lvgl/lvgl ^8.3.11; pinned to that release.
+dependencies:
+  lvgl/lvgl: "==8.3.11"
+  espressif/esp_lcd_gc9a01: "^2.0.0"
