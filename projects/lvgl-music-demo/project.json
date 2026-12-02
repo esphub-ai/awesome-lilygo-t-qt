@@ -1,5 +1,5 @@
 {
-  "id": "912f9256-5cf0-4bd2-a883-c4184776b65e",
+  "id": "eb8458a4-2743-40bd-a471-88ccc37ee3db",
   "name": "T-QT C6 LVGL Music Demo",
   "description": "EspHub port of Xinyuan-LilyGO/LilyGo-Display-IDF (commit b1a1cc54) for LILYGO T-QT C6. LILYGO’s official native ESP-IDF display demo for the T-QT C6, running the LVGL 8.3.11 music player UI. The demo illustrates LVGL rendering and animations with built-in artwork.",
   "boards": [
@@ -23,5 +23,6 @@
     {
       "file": "images/touch-scrolled.png"
     }
-  ]
+  ],
+  "sync_metadata": false
 }
