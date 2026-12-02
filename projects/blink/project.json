@@ -1,7 +1,7 @@
 {
   "id": "a4172961-8e22-4c6e-9985-bf18fffc0814",
   "name": "T-QT C6 Blink",
-  "description": "Blink the onboard breathing LED on GPIO9 every half second.",
+  "description": "EspHub adaptation for LILYGO T-QT C6 based on espressif/esp-idf blink example (commit f5c3654a). Blink the onboard breathing LED on GPIO9 every half second.",
   "boards": [
     "lilygo/t-qt-c6"
   ],
